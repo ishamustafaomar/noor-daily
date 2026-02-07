@@ -1,0 +1,58 @@
+{
+  "expo": {
+    "name": "Noor Daily",
+    "slug": "noor-daily",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FAF7F2"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.noordaily.app",
+      "infoPlist": {
+        "NSUserTrackingUsageDescription": "This app does not track you."
+      }
+    },
+    "android": {
+      "package": "com.noordaily.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FAF7F2"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "NOTIFICATIONS",
+        "SCHEDULE_EXACT_ALARM"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#5B7553"
+        }
+      ]
+    ],
+    "extra": {
+      "appStoreMetadata": {
+        "name": "Noor Daily — Islamic Affirmations",
+        "subtitle": "Daily Quran-based reminders & duas",
+        "description": "Build a positive mindset and stronger iman with daily Islamic affirmations, Qur'anic verses, duas, and Prophetic wisdom. Noor Daily helps Muslims of all ages start their day with spiritual encouragement rooted in the Quran and Sunnah.\n\nFeatures:\n- Daily Islamic affirmations based on tawakkul, sabr, shukr, and more\n- Daily Qur'anic verse with Arabic, translation, and reflection\n- Daily du'a from authentic sources\n- Reflection streaks to build consistent habits\n- Save and favorite your most meaningful content\n- Themed collections for different life moments\n- Gentle daily reminders (morning, evening, custom)\n\nThis app provides spiritual reminders and encouragement. It is not a substitute for professional mental health care.",
+        "keywords": "islam,quran,dua,affirmations,muslim,islamic,daily,reminder,spiritual,iman,tawakkul,sabr,gratitude",
+        "category": "Lifestyle",
+        "contentRating": "4+"
+      }
+    }
+  }
+}
